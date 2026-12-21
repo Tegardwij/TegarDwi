@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tegar Dwi – Creative Developer &amp; 3D Designer</title>
+<meta name="description" content="Portfolio of Tegar Dwi Bramantya: student at SMKN 11 Semarang, web developer, Python programmer and 3D designer.">
+<meta name="theme-color" content="#141414">
+<meta property="og:title" content="Tegar Dwi – Creative Developer &amp; 3D Designer">
+<meta property="og:description" content="Web development, Python, 3D design and AI-assisted workflow.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true"><span>TD</span><b id="count">0</b></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+<i class="progress" id="progress" aria-hidden="true"></i>
+<div class="hud l" id="xy" aria-hidden="true">X 0000 · Y 0000</div>
+<div class="hud r" aria-hidden="true">Semarang, ID · <span id="clock">--:--</span></div>
+
+<header class="nav">
+  <a class="brand" href="#top" data-hover>Tegar Dwi</a>
+  <nav aria-label="Main navigation">
+    <a href="#work" data-hover><sup>01</sup>Work</a>
+    <a href="#about" data-hover><sup>02</sup>About</a>
+    <a href="#skills" data-hover><sup>03</sup>Expertise</a>
+    <a href="#experience" data-hover><sup>04</sup>Experience</a>
+    <a href="#education" data-hover><sup>05</sup>Education</a>
+    <a href="#contact" data-hover><sup>06</sup>Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="status"><i></i>Available for opportunities</p>
+    <h1 aria-label="Tegar Dwi"><span class="line">TEGAR</span><span class="line">DWI</span></h1>
+    <div class="hero-foot">
+      <p class="lead">Student, IT enthusiast and 3D designer from Semarang. I build websites, Python tools and 3D assets, and I use AI to work faster, not to think less.</p>
+      <div class="cta">
+        <a class="btn solid" href="#work" data-magnetic data-hover>Explore my work</a>
+        <a class="btn" href="#contact" data-magnetic data-hover>Contact me</a>
+      </div>
+    </div>
+    <a class="scroll" href="#work" aria-label="Scroll to work"><span>Scroll</span><i></i></a>
+  </section>
+
+  <section id="work" class="sec">
+    <h2 class="sec-title reveal"><span>01</span>Selected work</h2>
+    <!-- EDIT: text, links and preview files. Add a View project button inside .w-main for any project that has a link. -->
+    <div class="work-wrap">
+      <ul class="works">
+        <li class="work reveal">
+          <span class="w-n">01</span>
+          <div class="w-main">
+            <div class="pv"><img src="assets/img/web-porto.png" alt="Preview of the portfolio website" loading="lazy"></div>
+            <h3>Personal Portfolio Website</h3>
+            <p>The first version of my own site, made to introduce myself and my work.</p>
+            <p class="w-meta">Web Development · HTML · CSS · JavaScript</p>
+            <a class="btn sm" href="https://tegardwij.github.io/Personal-Website/" target="_blank" rel="noopener" data-hover>View project</a>
+          </div>
+        </li>
+        <li class="work reveal">
+          <span class="w-n">02</span>
+          <div class="w-main">
+            <div class="pv"><img src="assets/img/python.png" alt="Preview of the Python mini projects" loading="lazy"></div>
+            <h3>Python Mini Projects</h3>
+            <p>Small apps for practicing Python: a Google Translate tool, a calculator and a digital clock.</p>
+            <p class="w-meta">Programming · Python</p>
+          </div>
+        </li>
+        <li class="work reveal">
+          <span class="w-n">03</span>
+          <div class="w-main">
+            <div class="pv"><video src="assets/video/3d-porto.mp4" muted loop playsinline preload="metadata"></video></div>
+            <h3>3D Design Projects</h3>
+            <p>Final project from my internship at RupaRaya.</p>
+            <p class="w-meta">3D Modeling · Blender</p>
+          </div>
+        </li>
+        <li class="work reveal">
+          <span class="w-n">04</span>
+          <div class="w-main">
+            <div class="pv"><img src="assets/img/unity.png" alt="Preview of the Unity game development projects" loading="lazy"></div>
+            <h3>Game Character Assets</h3>
+            <p>Character models and textures created for game development projects.</p>
+            <p class="w-meta">Game Development · Unity · C#</p>
+          </div>
+        </li>
+        <li class="work reveal">
+          <span class="w-n">05</span>
+          <div class="w-main">
+            <div class="pv"><div class="ph">Preview coming soon</div></div>
+            <h3>Experimental Projects</h3>
+            <p>Small tests and ideas where I try new tools and techniques.</p>
+            <p class="w-meta">Experiments · Various</p>
+          </div>
+        </li>
+      </ul>
+      <div class="stage" id="stage" aria-hidden="true"><span class="st-n" id="stn">01 / 05</span></div>
+    </div>
+  </section>
+
+  <section id="about" class="sec">
+    <h2 class="sec-title reveal"><span>02</span>About</h2>
+    <blockquote class="quote" id="quote">“Manusia itu semuanya sama, yang membedakan adalah siapa yang mau belajar dan terus belajar.”</blockquote>
+    <div class="about-grid">
+      <figure class="photo reveal">
+        <span aria-hidden="true">TD</span>
+        <!-- EDIT: put your photo at assets/img/avatar.jpg (portrait, about 800x1000px) -->
+        <img src="assets/img/avatar.jpg" alt="Portrait of Tegar Dwi" loading="lazy" onerror="this.remove()">
+      </figure>
+      <div class="about-text reveal">
+        <p>I'm Tegar Dwi Bramantya, a Software &amp; Game Development student at SMKN 11 Semarang.</p>
+        <p>I started with HTML and Python, then found 3D design. Now I use both to build things that look good and work well.</p>
+        <p>I like AI as a tool: it speeds up the boring parts so I can spend more time learning.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="sec">
+    <h2 class="sec-title reveal"><span>03</span>Expertise</h2>
+    <div class="sk reveal"><h3>Development</h3><p><span>HTML</span><i>/</i><span>CSS</span><i>/</i><span>JavaScript</span><i>/</i><span>Python</span></p></div>
+    <div class="sk reveal"><h3>Creative</h3><p><span>3D Design</span><i>/</i><span>Blender</span></p></div>
+    <div class="sk reveal"><h3>Technology</h3><p><span>AI Tools</span><i>/</i><span>AI-assisted workflow</span></p></div>
+  </section>
+
+  <section id="experience" class="sec">
+    <h2 class="sec-title reveal"><span>04</span>Experience</h2>
+    <div class="exp reveal">
+      <div class="big-n" aria-label="More than 5 months">5+<small>months</small></div>
+      <div>
+        <h3>Intern, RupaRaya</h3>
+        <p class="when">Sep 2025 – Feb 2026</p>
+        <ul>
+          <li>Worked in a professional environment</li>
+          <li>Used an AI-assisted workflow</li>
+          <li>Created 3D assets</li>
+          <li>Collaborated on team projects</li>
+          <li>Gained practical, hands-on experience</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="sec">
+    <h2 class="sec-title reveal"><span>05</span>Education &amp; certificates</h2>
+    <div class="edu">
+      <div class="edu-row reveal"><h3>SMKN 11 Semarang</h3><p>Major: PPLG / GIM</p></div>
+      <div class="edu-row reveal"><h3><b>670</b> TOEIC score</h3><p>English proficiency certificate</p></div>
+    </div>
+    <!-- EDIT: files go in assets/img/certificates/ (cert-1.jpg ... cert-5.jpg). Rename each caption to the real title.
+         To add more, copy one <button class="cert"> block. -->
+    <div class="strip reveal">
+      <button class="cert" type="button" data-hover><span class="frame"><img src="assets/img/certificates/cert-1.jpg" alt="Certificate 1" loading="lazy"></span><span class="cap">Certificate 1</span></button>
+      <button class="cert" type="button" data-hover><span class="frame"><img src="assets/img/certificates/cert-2.jpg" alt="Certificate 2" loading="lazy"></span><span class="cap">Certificate 2</span></button>
+      <button class="cert" type="button" data-hover><span class="frame"><img src="assets/img/certificates/cert-3.jpg" alt="Certificate 3" loading="lazy"></span><span class="cap">Certificate 3</span></button>
+      <button class="cert" type="button" data-hover><span class="frame"><img src="assets/img/certificates/cert-4.jpg" alt="Certificate 4" loading="lazy"></span><span class="cap">Certificate 4</span></button>
+      <button class="cert" type="button" data-hover><span class="frame"><img src="assets/img/certificates/cert-5.jpg" alt="Certificate 5" loading="lazy"></span><span class="cap">Certificate 5</span></button>
+    </div>
+  </section>
+
+  <section id="contact" class="sec contact">
+    <h2 class="sec-title reveal"><span>06</span>Contact</h2>
+    <p class="big reveal">Have an interesting project in mind? Let's talk.</p>
+    <a class="mail reveal" href="mailto:tegard2009@gmail.com" data-magnetic data-hover>tegard2009@gmail.com <span>↗</span></a>
+    <div class="cta reveal"><a class="btn solid" href="assets/cv/Tegar-Dwi-CV.pdf" download data-magnetic data-hover>Download CV</a></div>
+    <!-- EDIT: add your LinkedIn here once you have the exact URL -->
+    <ul class="socials reveal">
+      <li><a href="https://github.com/Tegardwij" target="_blank" rel="noopener" data-hover>GitHub</a></li>
+      <li><a href="https://instagram.com/tgrdwb" target="_blank" rel="noopener" data-hover>Instagram</a></li>
+      <li><a href="https://wa.me/6282314942285" target="_blank" rel="noopener" data-hover>WhatsApp</a></li>
+    </ul>
+  </section>
+</main>
+
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Certificate preview">
+  <button type="button" data-hover>Close</button>
+  <img src="" alt="">
+</div>
+<footer class="foot"><span>© <span id="year">2026</span> Tegar Dwi Bramantya</span><a href="#top" data-hover>Back to top ↑</a></footer>
+</body>
+</html>
